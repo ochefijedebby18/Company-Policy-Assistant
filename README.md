@@ -1,22 +1,22 @@
 # Company Policy Q&A Assistant
 
-A retrieval-augmented generation (RAG) application that answers employee questions using the supplied policy documents for Kestrel Nova Ltd.
+It's a retrieval-augmented generation (RAG) application that answers an employee questions using the supplied policy documents for Kestrel Nova Ltd.
 
 The assistant provides evidence-based answers, cites supporting policy sections, and refuses questions that cannot be answered from the available documents.
 
 ## Project Overview
 
-- **Company:** Kestrel Nova Ltd
-- **Framework:** FastAPI
-- **Language:** Python
-- **Retrieval:** TF-IDF with word and character features
-- **Document format:** Markdown
+**Company:** Kestrel Nova Ltd.
+**Framework:** FastAPI
+**Language:** Python
+**Retrieval:** TF-IDF (term frequency–inverse document frequency) with word and character features.
+**Document format:** Markdown
 
 ### Features
 
 - Loads and processes Markdown policy documents.
 - Splits policies into numbered sections.
-- Retrieves relevant sections using TF-IDF.
+- Retrieves relevant sections using TF-IDF (term frequency–inverse document frequency).
 - Generates answers from retrieved policy evidence.
 - Provides document IDs, section numbers, and exact supporting quotations.
 - Refuses unsupported questions instead of guessing.
@@ -196,3 +196,4 @@ results.csv contains the question, answer, answerability, citations, outcome, an
 ## License
 
 This project was developed as a practical engineering assignment. The supplied policy documents are fictional materials for Kestrel Nova Ltd.
+
